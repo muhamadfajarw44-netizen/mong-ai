@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>MONG AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<pre class="logo">
+███╗   ███╗ ██████╗ ███╗   ██╗ ██████╗ 
+████╗ ████║██╔═══██╗████╗  ██║██╔════╝ 
+██╔████╔██║██║   ██║██╔██╗ ██║██║  ███╗
+██║╚██╔╝██║██║   ██║██║╚██╗██║██║   ██║
+██║ ╚═╝ ██║╚██████╔╝██║ ╚████║╚██████╔╝
+╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝ 
+</pre>
+
+<p class="subtitle">>>> MONG AI TERMINAL INTERFACE <<<</p>
+
+<form method="POST">
+    <input type="text" name="pertanyaan" placeholder="ketik pertanyaan..." autocomplete="off" required>
+    <button type="submit">EXECUTE</button>
+</form>
+
+{% if jawaban %}
+<div class="response">
+<span class="label">MONG :</span>
+<pre>{{ jawaban }}</pre>
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>
